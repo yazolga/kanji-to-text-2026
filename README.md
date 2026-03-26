@@ -12,4 +12,4 @@ Web-приложение для распознавания текста на я�
 
 Подробности о модели на [GiHub](https://github.com/kha-white/manga-ocr).
 
-[Ссылка на развернутое приложение](https://yazolga-kanji-to-text-main-f0d9ge.streamlit.app/).
+[Ссылка на развернутое приложение](https://kanji-to-text-2026-urfu.streamlit.app/).
