@@ -31,7 +31,7 @@ def load_image():
     return None
 
 # Заголовок приложения
-st.title('🇯🇵 Распознай японский текст с изображения (Manga OCR)!')
+st.title('🇯🇵 Распознай японский текст с изображения!')
 
 # Загрузка модели один раз
 image_processor, tokenizer, model, device = load_model()
